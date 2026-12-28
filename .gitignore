@@ -1,0 +1,10 @@
+OS Files
+Thumbs.db
+.DS_Score
+
+Jupyter Notebook
+.ipynb_checkpoints/
+
+Virtual Environments
+.venv/
+.env/
